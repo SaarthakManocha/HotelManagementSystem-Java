@@ -1,0 +1,21 @@
+# Compiled class files
+bin/
+*.class
+
+# Database file (optional - include if you want sample data, exclude for clean repo)
+hotel_management.db
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
